@@ -5,6 +5,8 @@ description: Integrate the Whop Payments Network into your platform — pay-ins,
 
 # Whop Payments Network Integration
 
+> This skill moved to [whopio/skills](https://github.com/whopio/skills) (`whop-checkout`, `whop-payouts`, `whop-platforms`, `whop-webhooks`). Prefer those skills when installed; this copy is no longer updated.
+
 Whop provides a full payments network: accept payments (pay-ins), send payouts, embed checkout and wallet components, handle webhooks, manage connected accounts, and send notifications. This skill covers the patterns you need to integrate Whop into any platform.
 
 ## 1. SDK Packages
